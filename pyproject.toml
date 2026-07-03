@@ -1,0 +1,20 @@
+[project]
+name = "flowdesk-agent"
+version = "0.1.0"
+description = "企业 IT 支持系统的 Hybrid RAG + Tool Agent"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

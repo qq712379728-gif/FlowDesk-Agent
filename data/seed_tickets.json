@@ -1,0 +1,57 @@
+[
+  {
+    "ticket_id": "TCK-SEED-VPN-001",
+    "user_id": "seed-user-vpn",
+    "title": "VPN 无法连接",
+    "description": "员工在家办公时无法连接公司 VPN，提示认证超时，需要检查账号状态和客户端配置。",
+    "status": "open",
+    "priority": "high",
+    "category": "vpn",
+    "created_at": "2026-07-03T09:00:00+08:00",
+    "updated_at": "2026-07-03T09:00:00+08:00"
+  },
+  {
+    "ticket_id": "TCK-SEED-ACCOUNT-001",
+    "user_id": "seed-user-account",
+    "title": "账号密码重置",
+    "description": "员工忘记企业邮箱密码，无法登录办公系统，需要重置密码并确认账号未被锁定。",
+    "status": "open",
+    "priority": "medium",
+    "category": "account",
+    "created_at": "2026-07-03T09:10:00+08:00",
+    "updated_at": "2026-07-03T09:10:00+08:00"
+  },
+  {
+    "ticket_id": "TCK-SEED-SOFTWARE-001",
+    "user_id": "seed-user-software",
+    "title": "软件安装申请",
+    "description": "财务团队申请安装新版报销客户端，用于处理月度费用审核。",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "software",
+    "created_at": "2026-07-03T09:20:00+08:00",
+    "updated_at": "2026-07-03T09:20:00+08:00"
+  },
+  {
+    "ticket_id": "TCK-SEED-PERMISSION-001",
+    "user_id": "seed-user-permission",
+    "title": "权限申请",
+    "description": "新入职员工需要访问项目管理系统的研发空间，请开通对应权限。",
+    "status": "open",
+    "priority": "urgent",
+    "category": "permission",
+    "created_at": "2026-07-03T09:30:00+08:00",
+    "updated_at": "2026-07-03T09:30:00+08:00"
+  },
+  {
+    "ticket_id": "TCK-SEED-HARDWARE-001",
+    "user_id": "seed-user-hardware",
+    "title": "电脑硬件故障",
+    "description": "员工笔记本电脑频繁蓝屏，外接显示器无信号，需要硬件检测和备机支持。",
+    "status": "open",
+    "priority": "high",
+    "category": "hardware",
+    "created_at": "2026-07-03T09:40:00+08:00",
+    "updated_at": "2026-07-03T09:40:00+08:00"
+  }
+]
